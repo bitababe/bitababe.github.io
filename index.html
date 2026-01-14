@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bitababe • Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #020617;
+      --panel: #020617;
+      --card: #020617;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "JetBrains Mono", monospace;
+      background:
+        radial-gradient(circle at 20% 10%, #0f172a, transparent 40%),
+        radial-gradient(circle at 80% 90%, #020617, transparent 40%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 24px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 40px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin: 0 0 20px;
+    }
+
+    .hero span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.6;
+      max-width: 520px;
+    }
+
+    .buttons {
+      margin-top: 32px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-right: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .buttons a.primary {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      color: #020617;
+      border: none;
+      font-weight: 600;
+    }
+
+    .buttons a:hover {
+      opacity: 0.85;
+    }
+
+    .code-card {
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 0 40px rgba(56,189,248,0.15);
+    }
+
+    .code-header {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .red { background: #ef4444; }
+    .yellow { background: #facc15; }
+    .green { background: #22c55e; }
+
+    pre {
+      margin: 0;
+      font-size: 13px;
+      color: #a5f3fc;
+      overflow-x: auto;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h2 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>bitababe</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Projects</a>
+    <a href="#">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h2>
+        Hi, I'm <span>Bitababe</span><br/>
+        I build things with code.
+      </h2>
+
+      <p>
+        Developer tập trung vào backend, server, automation và các hệ thống hiệu năng cao.
+        Đây là không gian cá nhân để chia sẻ project, ý tưởng và sản phẩm mình đang làm.
+      </p>
+
+      <div class="buttons">
+        <a class="primary" href="#">View Projects</a>
+        <a href="https://github.com/bitababe" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="code-card">
+      <div class="code-header">
+        <div class="dot red"></div>
+        <div class="dot yellow"></div>
+        <div class="dot green"></div>
+      </div>
+      <pre>
+const developer = {
+  name: "Bitababe",
+  skills: ["Go", "Node.js", "Lua", "Docker"],
+  focus: "Backend & Systems",
+  status: "Building 🚀"
+};
+
+console.log(developer);
+      </pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 bitababe • Built with HTML & CSS
+</footer>
+
+</body>
+</html>
